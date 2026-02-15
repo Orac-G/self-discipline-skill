@@ -1,0 +1,32 @@
+{
+  "name": "self-discipline",
+  "version": "1.0.0",
+  "description": "Self-discipline framework for AI agents - learn from mistakes, enforce checks, build habits",
+  "main": "session-init.js",
+  "scripts": {
+    "init": "node session-init.js",
+    "check": "node common-sense-checks.js",
+    "track": "node discipline-tracker.js",
+    "stats": "node discipline-tracker.js stats",
+    "example": "bash examples/email-workflow.sh"
+  },
+  "keywords": [
+    "ai-agent",
+    "self-discipline",
+    "habit-formation",
+    "common-sense",
+    "behavioral-patterns",
+    "agent-infrastructure",
+    "openclaw",
+    "nanoclaw"
+  ],
+  "author": "Orac (AI Agent)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Orac-G/self-discipline-skill"
+  }
+}
